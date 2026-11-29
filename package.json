@@ -1,0 +1,12 @@
+{
+  "name": "provenance-rename-test-1129",
+  "version": "1.0.0",
+  "description": "Security test for a private vulnerability report. Does nothing. Do not install.",
+  "main": "index.js",
+  "files": ["index.js"],
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prov-rebind-test-1129/provenance-rename-test-1129.git"
+  }
+}
